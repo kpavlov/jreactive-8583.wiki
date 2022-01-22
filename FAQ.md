@@ -1,6 +1,6 @@
-#FAQ
+# FAQ
 
-##Q: How to write an ISO8583 Server
+## Q: How to write an ISO8583 Server
 
 1. Create a `MessageFactory`. It is responsible for instantiating new j8583 messages.
 
