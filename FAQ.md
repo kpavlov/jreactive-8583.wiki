@@ -44,3 +44,7 @@ server.addMessageListener(new IsoMessageListener<IsoMessage>() {
     server.init();
     server.start();
     ```
+
+## Q: I'm trying to implement a echo message rate of 120 seconds, but it seems that the connection breaks or is lost when the idleTimeout is set above 30 seconds.
+
+Try setting [idleTimeout](https://github.com/kpavlov/jreactive-8583/blob/master/src/main/kotlin/com/github/kpavlov/jreactive8583/ConnectorConfiguration.kt#L226) parameter in the configuration to something less than 30 sec and make sure that [echo message listener is enabled](https://github.com/kpavlov/jreactive-8583/blob/master/src/main/kotlin/com/github/kpavlov/jreactive8583/ConnectorConfiguration.kt#L215).
